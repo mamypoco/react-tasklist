@@ -1,0 +1,9 @@
+li button {
+  margin-left: 1rem;
+}
+
+.task-list {
+  border: 1px solid white;
+  padding: 1rem;
+  width: 15rem;
+}
